@@ -1,85 +1,120 @@
-# The Solopreneur's AI Digital Product Launch Kit
+# Solopreneur AI Digital Product Launch Kit
 
-Go from idea to first sale in 14 days with free AI tools. No team, no budget, no guesswork.
+A fill-in launch system for turning a small audience into a waitlist, a clean cart-open week, and a product that keeps selling. Copy the tables, prompts and scripts below and run your next launch in 14 days.
 
-## What's Inside
-- 14-Day Launch Timeline (D-14 to D+3)
-- 5-Email Launch Sequence (copy-paste)
-- Waitlist Growth Checklist
-- 10 Copy-Paste AI Prompts
-- Launch-Day Social Swipe File
-- Objection-Buster Table
-- Pre-Launch Sanity Checklist
+## The 3-Phase Launch Map
 
-## 14-Day Launch Timeline
-| Day | Focus | Action | AI Prompt |
-|-----|-------|--------|-----------|
-| D-14 | Niche | Pick one painful problem a specific audience pays to solve | P1 |
-| D-12 | Offer | Define product, price, promise in one sentence | P2 |
-| D-10 | Asset | Draft the lead magnet that earns the email | P3 |
-| D-8 | Waitlist | Build a 1-page waitlist (free Carrd/Tally) | P4 |
-| D-6 | Audience | List 10 communities where buyers gather | P5 |
-| D-4 | Content | Write 5 teaser posts from customer language | P6 |
-| D-2 | Sequence | Draft the 5-email launch sequence | P7 |
-| D-1 | Prep | Queue emails, set launch price, test links | P8 |
-| D-Day | Launch | Send email 1, post everywhere, go live | P9 |
-| D+1 | Proof | Collect screenshots, testimonials, replies | P10 |
-| D+2 | Urgency | Send last chance email, bump price | - |
-| D+3 | Wrap | Thank buyers, repurpose into next product | - |
+| Phase | Time | One Goal | What You Do |
+|---|---|---|---|
+| Pre-launch | 7-14 days | Collect hands-up intent | Waitlist page, behind-the-scenes posts, early-bird promise |
+| Launch week | 5-7 days | Turn interest into sales | Open cart, launch price, daily content + email, real deadline |
+| Post-launch | Ongoing | Keep selling | Buyer survey, testimonials, evergreen page, one sale a year |
 
-## 5-Email Launch Sequence
-| # | When | Subject | Hook |
-|---|------|---------|------|
-| 1 | D-Day 9:00 | It's live: your result kit | I built the exact system I wish I had when... |
-| 2 | D-Day +6h | Quick question about pain | What's the number one thing blocking your goal? |
-| 3 | D+1 9:00 | How customer got result in time | She used just 3 of the 10 prompts and... |
-| 4 | D+2 9:00 | Price goes up at midnight | The launch price locks tonight, here's why... |
-| 5 | D+3 9:00 | Last chance plus what's next | Doors close in 12h, here's what early buyers get next |
+## Choose Your Format
 
-## Waitlist Growth Checklist
-- [ ] One-line promise: Get result without pain
-- [ ] Waitlist page live with email field
-- [ ] Daily teaser in 2 communities (no spam)
-- [ ] Reply to every waitlist reply within 24h
-- [ ] Offer a bonus for first 50 signups
-- [ ] Share your build in public on X, LinkedIn, Reddit
-- [ ] Cross-promo with one non-competing creator
+| Format | Build Time | First-Product Fit | Order Bump |
+|---|---|---|---|
+| Template / toolkit | 1-2 weeks | Best: result same day | Swipe pack |
+| Short ebook / guide | 2-3 weeks | Good if you own a method | Checklist |
+| Mini-course (pre-sell) | 3-4 weeks | Good: record as you teach | Workbook |
+| Paid community | Ongoing | Only with an existing audience | Founding tier |
+
+## The One-Sentence Promise
+
+Formula: I help [who] get [result] with [format], without [main pain].
+
+| Weak | Strong |
+|---|---|
+| A marketing guide for creators | A 12-page Notion tracker that helps solo creators plan 30 days of content in one afternoon. |
+| A course on email | 5 plug-and-play email templates that turn a 200-person list into first sales. |
+| A productivity ebook | A one-page weekly OS that ends Sunday scrolling and ships your top 3 priorities. |
+
+## Phase 1 - Build the Waitlist (Days 1-14)
+
+Waitlist page skeleton (fill in brackets):
+
+- Headline: [Result] for [who], without [pain].
+- Sub-line: One [format] that lets you [outcome] in [time].
+- Bullets: [what they get] / [who it is for] / [what changes].
+- Promise: Join the list for first access and the lowest price I will ever offer.
+- One field only: email. Button: Get early access.
+
+| Day | Post | Email |
+|---|---|---|
+| 1 | The problem you heard in 3 DMs | - |
+| 3 | The mistake your product fixes | - |
+| 5 | One page of the product, blurred | - |
+| 7 | Your draft outline, messy and real | Waitlist invite to your list |
+| 9 | A beta tester early result | - |
+| 11 | Why you built it (personal story) | - |
+| 13 | Price and cart-open date reveal | Reminder: date + price |
+| 14 | Last call before doors open | Doors open tomorrow |
+
+## The Price Ladder
+
+| Window | Price | Who Gets It | Rule |
+|---|---|---|---|
+| First 24-48h | [X] | Waitlist only | Lowest price, ever |
+| Rest of launch week | [Y] | Everyone | Y = X + 30-50% |
+| After cart closes | [Z] | Everyone | Z = full price, held |
+
+Write the end date next to every price. A deadline that moves teaches your list to wait.
+
+## Phase 2 - Launch Week (Day by Day)
+
+| Day | Content Post | Email | Job |
+|---|---|---|---|
+| 1 | It is live + link | Waitlist first: doors open, early price | First sales |
+| 2 | Why I made it | It is live, what is inside | Emotional buy-in |
+| 3 | Show a lesson or page | Answers to top 3 questions | Remove doubt |
+| 4 | Buyer result or beta story | Proof: what early buyers say | Proof |
+| 5 | Who it is for / not for | The biggest doubt, answered | Self-qualify |
+| 6 | Bonus stack + price ends soon | What is included, deadline | Urgency |
+| 7 | Last call, exact close time | Launch price ends tonight | Close clean |
+
+## Phase 3 - Post-Launch to Evergreen
+
+1. Within 48h: survey every buyer, asking what almost stopped the purchase.
+2. Fix the one place buyers got stuck; that line goes on the sales page.
+3. Ask 5 buyers for a testimonial; trade a free update or bonus.
+4. Rebuild the sales page with real quotes and a real number.
+5. Convert the launch into an evergreen funnel: free lead magnet, 4-email nurture, always-on offer.
+6. Run one planned sale a year. Do not discount on impulse.
 
 ## 10 Copy-Paste AI Prompts
-| # | Use | Prompt |
-|---|-----|--------|
-| P1 | Niche | List 10 painful problems solopreneurs in niche pay to solve. Rank by urgency. |
-| P2 | Offer | Turn this problem into a one-sentence offer with a clear promise and price. |
-| P3 | Lead magnet | Create a 1-page checklist that solves problem in 10 minutes. |
-| P4 | Waitlist copy | Write a 30-word waitlist pitch that trades a bonus for an email. |
-| P5 | Audience | Name 10 active communities where audience asks about problem. |
-| P6 | Teasers | Write 5 teaser posts in the customer's own words about pain. |
-| P7 | Emails | Draft a 5-email launch sequence for product, friendly, no hype. |
-| P8 | Launch plan | Make a D-Day checklist: emails, posts, price, links, support. |
-| P9 | Launch post | Write a launch-day post that says what it is, who it's for, CTA. |
-| P10 | Proof | From these replies, extract 3 short testimonial-style quotes. |
 
-## Launch-Day Social Swipe
-- Post: After 14 days building in public, product is LIVE. It helps you result. Grab it here: link
-- Story: Behind the scenes, the 10 prompts that built this. Swipe file inside.
-- Reply template: Thanks, it's built for audience who want result without pain, happy to answer anything.
-- DM: Hey name, saw you struggling with pain. I just launched a kit for exactly that, link?
+| # | Prompt |
+|---|---|
+| 1 | "Act as a launch strategist. My product is [X] for [who], price [Y]. Write a one-sentence promise in 5 variants, each under 20 words." |
+| 2 | "Write the copy for a waitlist page: headline, sub-line, 3 bullets, one promise, one CTA. Audience: [who]. Pain: [pain]. Keep it plain, no hype." |
+| 3 | "Generate 10 behind-the-scenes post ideas for a 14-day pre-launch. Each must show the product being made, not just talk about it." |
+| 4 | "Draft 7 launch-week emails (one per day) using this map: [paste map]. Each under 150 words, one CTA, subject line included." |
+| 5 | "Turn these 3 buyer questions [paste] into a FAQ section that removes purchase doubt without overpromising." |
+| 6 | "Write 5 honest last-call posts for a cart close at [time/date]. No fake scarcity; state the real deadline." |
+| 7 | "Create a 6-question buyer survey that finds the exact objection that almost stopped the sale. Include one open question." |
+| 8 | "Rewrite this testimonial request so a busy buyer can reply in under 60 seconds: [paste]." |
+| 9 | "Given this product [describe], propose 3 order bumps priced under 30% of the main offer, with the one-line pitch for each." |
+| 10 | "Audit my launch plan [paste] for 5 FTC or honesty risks. List the exact line to change for each." |
 
-## Objection-Buster Table
-| Objection | Response |
-|-----------|----------|
-| Too expensive | It's less than one hour of a freelancer, reuse it forever. |
-| I'll do it myself | You can, the prompts do the heavy lifting for you. |
-| No time | It's built to save time, most finish in an afternoon. |
-| Does it work | Here are 3 results from early users: proof. |
+## Keep-Your-Word Rules
 
-## Pre-Launch Sanity Checklist
-- [ ] Link works on phone and desktop
-- [ ] Email sequence tested end-to-end
-- [ ] Price matches the promise
-- [ ] Refund policy stated
-- [ ] One clear CTA everywhere
-- [ ] Thank-you page delivers the product
+- The launch price ends when you said it ends. No extensions.
+- Never invent a testimonial, a buyer count, or a countdown.
+- Waitlist gets first access; say so and honor it.
+- If you refund, say why in the product notes, not in a sales email.
+- FTC: clearly disclose any paid partnership, and make income claims only if typical and documented.
 
-## Your Next Step
-Grab the kit, open the 14-day timeline, and run Prompt P1 today. Ship in 14 days, then do it again. Your first sale is closer than it feels.
+## Launch Preflight (30 Minutes)
+
+- [ ] Promise sentence fits on one line and names the result
+- [ ] Waitlist page live, email-only field, one CTA
+- [ ] Checkout tested on a phone from a real social app
+- [ ] All 7 launch emails written and scheduled
+- [ ] Price ladder and end date written down
+- [ ] Delivery email tested with a fresh inbox
+- [ ] 5 beta users asked for a quote
+- [ ] Refund and support address visible on the page
+
+## Your Next Move
+
+Fill in the promise sentence, put the waitlist page live today, and post your first behind-the-scenes update tomorrow. Want the editable version plus a 14-day fill-in tracker? Add your link here.
